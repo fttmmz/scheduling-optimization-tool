@@ -4,8 +4,8 @@ Reference for anyone — human or AI agent — adding a scheduling algorithm to 
 
 **If you are an AI agent:** this file is designed to be sufficient on its own. You should not need
 the rest of the repository read into context to write a correct algorithm. Everything in §3–§7 is
-verified against the current code. Follow §4 exactly; those four requirements are enforced by the
-test suite and three of them have been violated by every algorithm written here so far.
+verified against the current code (last checked 14 Dec 2026). Follow §4 exactly; those requirements
+are enforced by the test suite and every one of them has been violated here at least once.
 
 **If you are a human:** read §1, §2 and §7 before you design anything. §7 is a list of mistakes that
 have already been made in this codebase, each of which cost days.
@@ -159,6 +159,14 @@ wrongly:
 | tier | weight | what |
 | --- | --- | --- |
 | **HARD** | 3.0 | a room, an instructor, or one section's own two blocks in two places at one hour; a class in a forbidden room (below) |
+
+"At one hour" means **in real time**: two different slots clash when they share a day and at least one
+minute (`M 09:30-10:45` and `MW 09:30-10:45` clash). See §4.4.
+
+> **Not yet a rule: two different courses taken by the same students.** The only student check today is
+> a section's own meeting blocks (`sibling_key`). The data has no student-to-course link (only an
+> enrolment count per section), so a student's two courses can still land at the same hour. Adding
+> this as a hard requirement is the next planned piece of work.
 | **UNSCHEDULED** | 2.0 | a section left with no placement |
 | **SOFT** | 0.5 | room type, campus, department, capacity overflow, and the time axis |
 
@@ -235,7 +243,7 @@ algorithm (like `greedy`) may expose only the single-run form.
 
 **`seeds=` is required on the `_runs` form** and is how the shared seed list reaches your
 algorithm — §9. Default it to `None` (meaning "use the shared list") so the API keeps working
-unchanged; all five existing algorithms already accept it.
+unchanged; every registered algorithm except `greedy` already accepts it.
 
 ### Registration — both places required
 
@@ -247,6 +255,10 @@ unchanged; all five existing algorithms already accept it.
        "hybrid": hybrid_runs,
        "grasp": grasp_runs,
        "pso": pso_runs,
+       "ml_greedy": ml_greedy_runs,
+       "rl": rl_runs,
+       "alns": alns_runs,
+       "simulated_annealing": simulated_annealing_runs,
        "yourname": yourname_runs,        # <- add
    }
    ```
@@ -258,7 +270,7 @@ unchanged; all five existing algorithms already accept it.
 
 ---
 
-## 4. The four non-negotiable requirements
+## 4. The five non-negotiable requirements
 
 Every one of these has been violated in this codebase, most of them more than once.
 
@@ -309,9 +321,27 @@ and an item that loses one is silently judged by different rules. Dropping `leve
 is the one place those fields are copied. Pinned by `test_greedy_carries_level_into_every_item` and
 `test_items_are_judged_like_sections`.
 
-### 4.4 Pass the shared test suite
+### 4.4 Keep occupancy in the overlap-aware containers
 
-`pytest tests/test_algorithms.py` with your algorithm in `ALGORITHMS`. Not negotiable — see §8.
+```python
+from backend.Optimization.constraints import OverlapSet, OverlapCounter, OwnerMap, slots_clash
+
+occupied_rooms = OverlapSet()          # not set()
+occupied_rooms.add((room.id, ts.id))
+(room.id, other_ts.id) in occupied_rooms   # True if other_ts overlaps ts in real time
+```
+
+Never decide "is this slot free" by comparing slot IDs. Two different IDs can overlap (`M 09:30-10:45`
+and `MW 09:30-10:45`), and a plain `set()` of `(room, slot_id)` lets you double-book them. Every
+algorithm here produced 800 to 2,400 such clashes per run before this was fixed, while the evaluator
+reported 0. `OverlapCounter` is the counting version (for incremental local search) and `OwnerMap`
+records who holds a slot. `tests/test_overlap.py` runs every algorithm on a timetable that the slot-ID
+check would double-book.
+
+### 4.5 Pass the shared test suite
+
+`pytest tests/test_algorithms.py tests/test_overlap.py` with your algorithm in `ALGORITHMS` in
+`tests/test_algorithms.py` (`test_overlap.py` imports the same list). Not negotiable — see §8.
 
 ---
 
@@ -360,8 +390,8 @@ passes_hard_constraints(section, room, timeslot,
                         occupied_rooms=None) -> bool
 ```
 
-Hard rules only: no double-booked room, no double-booked instructor. Pass the occupancy sets if you
-have them (O(1)); otherwise it scans the partial schedule (O(n)).
+Hard rules only: no double-booked room, no double-booked instructor. Pass your occupancy containers
+(`OverlapSet`s, §4.4) if you have them; otherwise it scans the partial schedule (O(n)).
 
 ```python
 instructor_occupancy_ids(obj) -> tuple    # see 4.2
@@ -438,7 +468,7 @@ in 3-hour blocks. It went unnoticed for months.)
 ```python
 import random
 from backend.Optimization.constraints import (
-    section_needs, get_viable_rooms, get_valid_timeslots_for_section,
+    OverlapSet, section_needs, get_viable_rooms, get_valid_timeslots_for_section,
     passes_hard_constraints, instructor_occupancy_ids, finalize_schedule,
     room_soft_penalty, time_soft_penalty,
 )
@@ -465,8 +495,8 @@ def yourname_schedule(sections, timeslots, rooms, valid_timeslot_cache=None):
         ))
 
     schedule = []
-    occupied_rooms = set()          # (room_id, timeslot_id)
-    occupied_instructors = set()    # (instructor_id, timeslot_id)
+    occupied_rooms = OverlapSet()          # (room_id, timeslot_id), real-time clash rule
+    occupied_instructors = OverlapSet()    # (instructor_id, timeslot_id)
 
     for section, needs, viable_rooms, valid_slots in candidates:
         room = timeslot = None
@@ -523,24 +553,24 @@ def yourname_runs(sections, timeslots, rooms, num_runs=30, seeds=None):
 1. **Verify your randomness**: build a
    population, compare the members, and assert they differ. A `random.choice` in a fallback branch
    that never fires is not randomness.
-
-4. **No elitism.** Replacing the population wholesale and reading the best from the *final*
+2. **No elitism.** Replacing the population wholesale and reading the best from the *final*
    generation lets a search end worse than it was at generation 3. Track the global best.
-5. **Scoring candidates without the time axis.** See §2 and §5.
-6. **Forcing a conflict instead of leaving a section unplaced.** See §2.
-7. **Seeding an occupancy map only from roomed items.** Time-only classes hold their teachers'
+3. **Scoring candidates without the time axis.** See §2 and §5.
+4. **Forcing a conflict instead of leaving a section unplaced.** See §2.
+5. **Seeding an occupancy map only from roomed items.** Time-only classes hold their teachers'
    hours. See §4.2.
-8. **Reading `.instructor_id` for occupancy.** Silently ignores every instructor after the first.
-9. **Dropping `level` / `course_class`.** See §4.3.
-10. **Keying a course rule on `level`.** It carries eight values, and 356 of 1,959 timed
-    `Lecture Undergraduate` rows are filed under `Fine Art`, `Diploma`, `Intensive English` or
-    `Foundation Year` — all silently exempted from a rule their type obeys at 94%. **Key on
-    `course_type`**, like every other rule in the module.
-11. **Rooms with capacity 0 mean "unknown", not "no seats".** They are charged the full overflow
+6. **Reading `.instructor_id` for occupancy.** Silently ignores every instructor after the first.
+7. **Dropping `level` / `course_class`.** See §4.3.
+8. **Comparing slot IDs to decide "is it free".** Different IDs can overlap in real time. See §4.4.
+9. **Keying a course rule on `level`.** It carries eight values, and 356 of 1,959 timed
+   `Lecture Undergraduate` rows are filed under `Fine Art`, `Diploma`, `Intensive English` or
+   `Foundation Year` — all silently exempted from a rule their type obeys at 94%. **Key on
+   `course_type`**, like every other rule in the module.
+10. **Rooms with capacity 0 mean "unknown", not "no seats".** They are charged the full overflow
     penalty so they never look like a perfect fit.
-12. **A synthetic test dataset small enough to read is usually small enough to pass by accident.**
+11. **A synthetic test dataset small enough to read is usually small enough to pass by accident.**
     Three of our guards first passed with the bug reintroduced. See §8.
-13. **Seeding one generator when your module draws from two.** `seed_all()` reaches the `random`
+12. **Seeding one generator when your module draws from two.** `seed_all()` reaches the `random`
     module and numpy's global state, and nothing else. A `np.random.default_rng(...)` or
     `random.Random(...)` you built yourself ignores it, so the run half-repeats and the benchmark
     is not reproducible. PSO draws from both — see how `pso_runs` handles it, and §9.
@@ -566,6 +596,7 @@ needing a shared room — and checks:
 | `test_all_levels_survive` | dropped `level` |
 | `test_honours_the_evening_preference` | a scorer blind to the time axis |
 | `test_the_preference_never_costs_a_placement` | a preference used as a filter |
+| `tests/test_overlap.py::test_no_algorithm_double_books_overlapping_slots` | slot-ID occupancy (§4.4) |
 
 It would have caught three of the four bugs found during the last rework. Treat "that suite passes
 with my algorithm listed" as the definition of done.
@@ -668,10 +699,10 @@ This work is going into a paper. The algorithm you write must be defensible as w
 
 ### Choosing what to implement
 
-- **Prefer taxonomy coverage over novelty.** We already have a constructive heuristic, a GA, a PSO,
-  a GRASP and a hybrid. A fourth population-based swarm method adds nothing to the paper.
-  What is missing is trajectory-based local search (simulated annealing, tabu search, late acceptance
-  hill climbing), an exact or hybrid-exact reference, and a hyper-heuristic.
+- **Prefer taxonomy coverage over novelty.** We already have a constructive heuristic (greedy), a GA,
+  a GA + tabu hybrid, GRASP, PSO, simulated annealing, ALNS, an ML-guided greedy and an RL scheduler.
+  Another population-based swarm method adds nothing to the paper. What is still missing is an exact
+  or hybrid-exact reference in the repo and a hyper-heuristic.
 - **Be aware of the metaphor critique.** There is a substantial literature criticising "novel"
   metaphor-named metaheuristics as rediscoveries of existing methods, published with weak
   benchmarking. Read it before picking an animal-named 2023 optimizer, and be ready to justify your
@@ -697,6 +728,7 @@ Before opening a pull request:
 - [ ] `section_needs()` consulted; nothing placed that does not need placing
 - [ ] `instructor_occupancy_ids()` (plural) used everywhere occupancy is built
 - [ ] occupancy recorded for time-only sections, not just roomed ones
+- [ ] occupancy kept in `OverlapSet` / `OverlapCounter` / `OwnerMap`, never a plain `set()` of slot IDs
 - [ ] `level`, `course_class`, `instructor_ids`, `pattern_index` on every `ScheduleItem`
 - [ ] `finalize_schedule(..., rooms=rooms)` called on the returned schedule
 - [ ] nothing forced into a conflicting placement to avoid leaving it unscheduled

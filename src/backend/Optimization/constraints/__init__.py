@@ -12,6 +12,7 @@ without touching callers:
     hard.py              the hard tier: double-booked room or instructor
     overlap.py           when two different slots clash in real time; overlap-aware occupancy containers
     registrar.py         the registrar's practice learned from the base schedule (slots, formats, rooms)
+    cohorts.py           student cohorts: a programme's term courses must be registrable together
     repair.py            finalize_schedule(), run by every algorithm on its result
     preprocessing.py     section tagging done once by main.py
     institution_data.py  the real course ids the rules above depend on
@@ -76,6 +77,13 @@ from .registrar import (
     guideline_ids as registrar_guideline_ids,
     learn as learn_registrar_practice,
     room_cache_key as registrar_room_cache_key,
+)
+from .cohorts import (
+    CohortSet,
+    activate as activate_cohorts,
+    active as active_cohorts,
+    cohort_report,
+    count_cohort_conflicts,
 )
 from .repair import finalize_schedule, resolve_sibling_time_conflicts, unify_sibling_rooms
 from .rooms import (

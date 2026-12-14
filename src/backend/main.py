@@ -32,6 +32,7 @@ from backend.Optimization.evaluation import (
     total_soft_penalty,
     total_time_penalty,
 )
+from backend.Optimization.constraints.cohorts import cohort_report, count_cohort_conflicts
 from backend.Optimization.InstructorPreferences.preference_config import (
     PreferenceRunConfig,
     get_preference_calculator,
@@ -160,11 +161,6 @@ class TimetableRequest(BaseModel):
 
 
 class LoginRequest(BaseModel):
-    email: str
-    password: str
-
-
-class SignupRequest(BaseModel):
     email: str
     password: str
 
@@ -485,6 +481,9 @@ def evaluate_schedule(schedule_items, scheduling_data: Dict[str, Any],
         # Classes in a forbidden room (lecture in a lab, lab in another
         # department's lab, wrong side of the medical campus line).
         "room_rules": count_room_rule_violations(schedule_items, rooms),
+        # Plan cohorts (programme + term, per student stream) whose courses cannot be registered
+        # together. 0 while no student_cohorts row is loaded (constraints/cohorts.py).
+        "student_cohorts": count_cohort_conflicts(schedule_items),
     }
     soft_detail = soft_violation_counts(schedule_items, rooms, timeslots)
     soft_detail["timeslot_guidelines"] = count_timeslot_guideline_conflicts(
@@ -540,6 +539,8 @@ def evaluate_schedule(schedule_items, scheduling_data: Dict[str, Any],
         },
         "fitness": fitness_score,
         "preferences": preference_note,
+        # Which cohorts fail (hard) and which report-only cohorts have incompatible course pairs.
+        "student_cohorts": cohort_report(schedule_items),
         "total_sections": len(sections),
     }
 
@@ -661,53 +662,6 @@ def login(request: LoginRequest, http_request: Request):
         "user_id": profile_res.data["user_id"],
         "email": profile_res.data["email"],
         "role": profile_res.data["role"],
-        "access_token": auth_response.session.access_token,
-        "refresh_token": auth_response.session.refresh_token,
-    }
-
-
-@app.post("/api/auth/signup")
-async def signup(request: SignupRequest):
-    try:
-        auth_response = make_auth_client().auth.sign_up(
-            {"email": request.email, "password": request.password}
-        )
-    except Exception as exc:
-        raise HTTPException(status_code=400, detail=str(exc))
-
-    if not auth_response.user:
-        raise HTTPException(status_code=400, detail="Could not create account")
-
-    auth_id = str(auth_response.user.id)
-    # The app has two roles, admin and instructor. Signup used to give "student",
-    # which the app does not have, and the frontend sent such accounts to the admin
-    # pages. A new account is an instructor: it sees only the Preferences page, which
-    # works once an admin links the account to an instructor record (instructor.user_id).
-    profile_res = (
-        supabase.table("user")
-        .insert({"auth_id": auth_id, "email": request.email, "role": "instructor"})
-        .execute()
-    )
-
-    if not profile_res.data:
-        raise HTTPException(status_code=500, detail="Account created but profile setup failed")
-
-    profile = profile_res.data[0]
-
-    if not auth_response.session:
-        return {
-            "user_id": profile["user_id"],
-            "email": profile["email"],
-            "role": profile["role"],
-            "access_token": None,
-            "refresh_token": None,
-            "message": "Account created. Please check your email to confirm before logging in.",
-        }
-
-    return {
-        "user_id": profile["user_id"],
-        "email": profile["email"],
-        "role": profile["role"],
         "access_token": auth_response.session.access_token,
         "refresh_token": auth_response.session.refresh_token,
     }

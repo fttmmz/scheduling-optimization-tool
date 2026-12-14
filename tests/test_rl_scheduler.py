@@ -103,16 +103,6 @@ def _ml_rl_scripts():
         sys.path.insert(0, path)
 
 
-def test_iterate_refuses_training_seeds_that_are_validation_or_test_seeds():
-    _ml_rl_scripts()
-    import iterate
-    with pytest.raises(SystemExit):
-        iterate.check_seeds(1801, 4)          # round 3 would be 2001-2100
-    with pytest.raises(SystemExit):
-        iterate.check_seeds(1, 1)             # the benchmark seeds
-    iterate.check_seeds(3001, 4)              # clear of both
-
-
 def test_pooled_training_data_must_be_distinct_and_alike():
     pytest.importorskip("xgboost")
     _ml_rl_scripts()

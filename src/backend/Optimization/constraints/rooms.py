@@ -72,7 +72,7 @@ PRACTICAL_LECTURE_COURSE_IDS = getattr(_institution, "PRACTICAL_LECTURE_COURSE_I
 # medical rule), so a database without section_info behaves as before.
 
 
-# COURSE-TYPE → ROOM-TYPE MAPPING
+# COURSE-TYPE to ROOM-TYPE MAPPING
 
 COURSE_TYPE_TO_ROOM_TYPE = {
     "Lecture Undergraduate": "classroom",
@@ -188,9 +188,7 @@ def get_building_campus(building) -> str:
         if 7 <= num <= 12:
             return "MAIN"
 
-    # Building numbers above 12 (e.g. 'M23', 'M31') are a genuine separate
-    # medical campus at this university, confirmed against real data --
-    # this is an intentional 4th campus identity, not an accidental catch-all.
+   
     return "MEDICAL"
 
 

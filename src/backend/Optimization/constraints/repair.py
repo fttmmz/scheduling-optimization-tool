@@ -1,6 +1,7 @@
 """Post-passes every algorithm runs on its result (via finalize_schedule).
 
-They fix sibling meeting blocks, which no algorithm couples while placing."""
+They fix sibling meeting blocks and, while student cohorts are active, cohorts whose courses cannot be
+registered together -- couplings no algorithm tracks while placing."""
 
 from collections import Counter
 
@@ -113,12 +114,240 @@ def finalize_schedule(schedule, sections, timeslots, valid_timeslot_cache=None,
 
     Order matters: separate the sibling blocks in TIME first, because two blocks
     sharing an hour can never also share a room -- unifying rooms before the
-    times are fixed would silently do nothing.
+    times are fixed would silently do nothing. The student-cohort repair moves
+    blocks in time too, so it also runs before the rooms are unified.
     """
     schedule = resolve_sibling_time_conflicts(
         schedule, sections, timeslots, valid_timeslot_cache
     )
+    schedule = repair_student_cohorts(schedule, sections, timeslots, valid_timeslot_cache, rooms)
     return unify_sibling_rooms(schedule, rooms)
+
+
+def repair_student_cohorts(schedule, sections, timeslots, valid_timeslot_cache=None, rooms=None,
+                           max_passes=6):
+    """Move sections so failing student cohorts get a clash-free combination back (cohorts.py).
+
+    Only while cohorts are active; otherwise the schedule is returned untouched. For every cohort and
+    stream with no clash-free combination, each placed block of each of its courses is tried in its own
+    valid timeslots, preferred hours first. A move is taken only when
+      * the block's room (or, for a single-block section, another allowed room) is free at the new slot,
+        every one of its instructors is free, and its sibling blocks do not clash with it -- so the move
+        never adds a room, instructor or sibling conflict; and
+      * it fixes the cohort and the number of failing cohorts that contain the moved course goes DOWN
+        (cohorts without that course cannot change); or, for a cohort that needs several moves, one
+        more of the cohort's courses fits alongside the others (cohorts.max_satisfiable) without
+        raising that number.
+    Passes repeat (up to *max_passes*) so a cohort with two clashes is fixed one move at a time.
+    Soft costs may rise: a hard conflict (3.0) outweighs any soft cost. Unplaced sections stay unplaced.
+    """
+    from . import cohorts as C
+    from .timeslots import time_soft_penalty
+
+    cohort_set = C.active()
+    if cohort_set is None or not cohort_set.hard:
+        return schedule
+
+    ts_by_id = {ts.id: ts for ts in timeslots}
+    section_by_key = {(s.course.id, str(s.no), getattr(s, "pattern_index", 0)): s for s in sections}
+    by_course = {}
+    for item in schedule:
+        by_course.setdefault(int(item.course_id), []).append(item)
+    # Cohorts each course belongs to (as a course or inside an elective group).
+    touches = {}
+    for cohort in cohort_set.hard:
+        for course in cohort.courses.union(*cohort.groups):
+            touches.setdefault(course, []).append(cohort)
+    clash = C._Clash()
+
+    def failing(cohorts):
+        bad = set()
+        needed = {c for cohort in cohorts for c in cohort.courses.union(*cohort.groups)}
+        items = [it for c in needed for it in by_course.get(c, ())]
+        for stream in {s for cohort in cohorts for s in cohort.streams}:
+            options = C.section_options(items, cohort_set.streams.get(stream, frozenset()))
+            for cohort in cohorts:
+                if stream in cohort.streams:
+                    its = C._items(cohort, options, clash)
+                    if its and not C.has_combination(its, clash):
+                        bad.add((id(cohort), stream))
+        return bad
+
+    def candidate_slots(item):
+        key = (item.course_id, str(item.section))
+        ids = (valid_timeslot_cache or {}).get(key)
+        if ids is None:
+            section = section_by_key.get((item.course_id, str(item.section), item.pattern_index))
+            ids = {ts.id for ts in get_valid_timeslots_for_section(section, timeslots)} if section else set()
+        return sorted((i for i in ids if i in ts_by_id and i != item.timeslot_id),
+                      key=lambda i: (time_soft_penalty(item, ts_by_id[i]), i))
+
+    def cohort_items(cohort, stream):
+        items = [it for c in cohort.courses.union(*cohort.groups) for it in by_course.get(c, ())]
+        return C._items(cohort, C.section_options(items, cohort_set.streams.get(stream, frozenset())), clash)
+
+    def still_fails(cohort, stream):
+        """One cohort in one stream: the cheap first test for a candidate move."""
+        its = cohort_items(cohort, stream)
+        return bool(its) and not C.has_combination(its, clash)
+
+    def unmet(cohort, stream):
+        """Progress measure for a cohort that needs several moves: how many of its courses cannot be
+        held alongside the others (0 = the cohort passes). Counting incompatible PAIRS missed cohorts
+        with two separate three-way conflicts: they have none, so fixing one looked like no progress."""
+        its = cohort_items(cohort, stream)
+        return len(its) - C.max_satisfiable(its, clash)
+
+    occupied_rooms, occupied_instructors = _occupancy_of(schedule)
+    siblings = group_siblings(schedule)
+    viable_rooms = {}
+
+    def book(item, add):
+        if item.timeslot_id is None:
+            return
+        op = occupied_rooms.add if add else occupied_rooms.discard
+        if item.room_id is not None and item.timeslot_id is not None:
+            op((item.room_id, item.timeslot_id))
+        op = occupied_instructors.add if add else occupied_instructors.discard
+        for i in instructor_occupancy_ids(item):
+            op((i, item.timeslot_id))
+
+    def free_placement(item, slot):
+        """(slot, room) when *item* can sit at *slot* without a room, instructor or sibling clash, given
+        the current bookings (its own booking must already be removed); otherwise None."""
+        if any((i, slot) in occupied_instructors for i in instructor_occupancy_ids(item)):
+            return None
+        group = [s for s in siblings.get(sibling_key(item), ()) if s is not item]
+        if any(s.timeslot_id is not None and slots_clash(slot, s.timeslot_id) for s in group):
+            return None
+        room = item.room_id
+        if room is not None and (room, slot) in occupied_rooms:
+            room = None
+            if not group and rooms:
+                if id(item) not in viable_rooms:
+                    viable_rooms[id(item)] = [r.id for r in get_viable_rooms_for_schedule_item(item, rooms)]
+                room = next((r for r in viable_rooms[id(item)] if (r, slot) not in occupied_rooms), None)
+            if room is None:
+                return None
+        return slot, room
+
+    def plan_moves(cohort, stream, budget=2, max_plans=40):
+        """Two coordinated moves for a cohort that no single move helps (Law year 3, women, 14 Dec: a
+        lab clashes with one course and a lecture with another; moving either alone changes nothing).
+        Searches section combinations where up to *budget* blocks of the cohort's own courses go to free
+        slots, then applies a plan only if it fixes the cohort without more failing cohorts overall."""
+        allowed = cohort_set.streams.get(stream, frozenset())
+
+        def free_slots(item):
+            book(item, False)
+            out = [p for p in (free_placement(item, s) for s in candidate_slots(item)) if p]
+            book(item, True)
+            return out
+
+        plans = C.move_plans(cohort, [it for c in cohort.courses for it in by_course.get(c, ())],
+                             [it for g in cohort.groups for c in g for it in by_course.get(c, ())],
+                             allowed, free_slots, clash, budget=budget)
+        for n, moves in enumerate(plans):
+            if n >= max_plans:
+                break
+            moved_courses = {int(it.course_id) for it, _ in moves}
+            affected = list({id(c): c for course in moved_courses for c in touches.get(course, ())}.values())
+            before = failing(affected)
+            old = [(it, it.timeslot_id, it.room_id) for it, _ in moves]
+            applied = []
+            for it, _ in moves:
+                book(it, False)
+            for it, (slot, _) in moves:
+                placement = free_placement(it, slot)     # re-checked: the moved blocks may share a room
+                if placement is None:
+                    break
+                it.timeslot_id, it.room_id = placement
+                book(it, True)
+                applied.append(it)
+            ok = len(applied) == len(moves) and not still_fails(cohort, stream)
+            if ok and len(failing(affected)) < len(before):
+                return True
+            for it in applied:
+                book(it, False)
+            for it, slot, room in old:
+                it.timeslot_id, it.room_id = slot, room
+                book(it, True)
+        return False
+
+    for _ in range(max_passes):
+        bad_pairs = C.failed_cohorts(schedule, cohort_set)
+        if not bad_pairs:
+            break
+        moved_any = False
+        for cohort, stream in bad_pairs:
+            allowed = cohort_set.streams.get(stream, frozenset())
+            # Courses shared by fewer cohorts first: moving them is cheaper to check and less likely
+            # to break another programme (Arabic Language sits in 20 programmes' plans).
+            courses = sorted(cohort.courses.union(*cohort.groups),
+                             key=lambda c: (len(touches.get(c, ())), c))
+            if not still_fails(cohort, stream):
+                continue                        # an earlier move already fixed this cohort
+            unmet_before = unmet(cohort, stream)
+            fixed = False
+            for course in courses:
+                affected = touches.get(course, [])
+                before = None                   # computed only once a candidate fixes the target
+                for item in by_course.get(course, ()):
+                    if item.timeslot_id is None or item.campus not in allowed:
+                        continue
+                    old_slot, old_room = item.timeslot_id, item.room_id
+                    instructors = instructor_occupancy_ids(item)
+                    group = [s for s in siblings.get(sibling_key(item), ()) if s is not item]
+                    if old_room is not None:
+                        occupied_rooms.discard((old_room, old_slot))
+                    for i in instructors:
+                        occupied_instructors.discard((i, old_slot))
+                    accepted, viable = False, None
+                    for slot in candidate_slots(item):
+                        if any((i, slot) in occupied_instructors for i in instructors):
+                            continue
+                        if any(s.timeslot_id is not None and slots_clash(slot, s.timeslot_id) for s in group):
+                            continue
+                        room = old_room
+                        if old_room is not None and (old_room, slot) in occupied_rooms:
+                            room = None
+                            if not group and rooms:
+                                if viable is None:
+                                    viable = [r.id for r in get_viable_rooms_for_schedule_item(item, rooms)]
+                                room = next((r for r in viable if (r, slot) not in occupied_rooms), None)
+                            if room is None:
+                                continue
+                        item.timeslot_id, item.room_id = slot, room
+                        solved = not still_fails(cohort, stream)
+                        # A move counts when it fixes the cohort, or -- for a cohort that needs several
+                        # moves -- when one more of its courses fits alongside the others.
+                        progress = solved or unmet(cohort, stream) < unmet_before
+                        if progress:
+                            if before is None:
+                                item.timeslot_id, item.room_id = old_slot, old_room
+                                before = failing(affected)
+                                item.timeslot_id, item.room_id = slot, room
+                            after = len(failing(affected))
+                            # Fixing must lower the failing count; a partial step must not raise it.
+                            if after < len(before) or (not solved and after <= len(before)):
+                                accepted = True
+                                break
+                        item.timeslot_id, item.room_id = old_slot, old_room
+                    if item.room_id is not None:
+                        occupied_rooms.add((item.room_id, item.timeslot_id))
+                    for i in instructors:
+                        occupied_instructors.add((i, item.timeslot_id))
+                    if accepted:
+                        moved_any = fixed = True
+                        break
+                if fixed:
+                    break
+            if not fixed and still_fails(cohort, stream):
+                fixed = plan_moves(cohort, stream)
+                moved_any = moved_any or fixed
+        if not moved_any:
+            break
+    return schedule
 
 
 def unify_sibling_rooms(schedule, rooms=None):

@@ -16,7 +16,7 @@ schedule, so no run needs instrumenting.
 Reads the local OFFLINE snapshot in tests/fixtures/ (gitignored -- create it
 with tests/snapshot_refresh.py), the same data loader.load_section_details()
 pulls from Supabase (schedule_id=1). Nothing here
-imports backend.database.db. See ml/DATA_DICTIONARY.md for every column.
+imports backend.database.db.
 
 Run from the repo root:
 

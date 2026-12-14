@@ -2,7 +2,7 @@
 
 Occupancy used to be keyed by slot ID alone, so a room at `M 09:30-10:45` was "free" for
 `MW 09:30-10:45`. On the real snapshot every algorithm produced hundreds of such clashes while the
-evaluator reported 0 (PAPER_RESULTS_DRAFT.md section 00). These tests pin the rule, the evaluator's counts,
+evaluator reported 0. These tests pin the rule, the evaluator's counts,
 and every algorithm on a dataset where the slot-ID check WOULD double-book.
 """
 import pytest

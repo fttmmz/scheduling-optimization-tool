@@ -4,7 +4,7 @@ from backend.models.models import (
 )
 from backend.database.db import supabase
 from backend.Optimization.constraints import (
-    RegistrarPractice, activate_registrar_practice, is_placeholder_timeslot,
+    CohortSet, RegistrarPractice, activate_cohorts, activate_registrar_practice, is_placeholder_timeslot,
 )
 
 
@@ -127,11 +127,37 @@ def load_registrar_practice():
     return RegistrarPractice(res.data[0]["practice"])
 
 
+def load_student_cohorts():
+    """The student cohorts for the term being scheduled, or None (the rule is then off).
+
+    From the student_cohorts table (scripts/study_plans/export_cohorts.py + upload_cohorts.py), newest
+    row. A cohort is a programme's term courses; the hard rule asks that at least one clash-free
+    combination of their sections exists (constraints/cohorts.py).
+    """
+    try:
+        res = (
+            supabase.table("student_cohorts")
+            .select("cohorts")
+            .order("built_at", desc=True)
+            .limit(1)
+            .execute()
+        )
+    except Exception as exc:
+        print(f"[loader] WARNING: student_cohorts could not be read ({type(exc).__name__}); "
+              "the student cohort rule is off")
+        return None
+    if not res.data:
+        print("[loader] WARNING: student_cohorts is empty; the student cohort rule is off")
+        return None
+    return CohortSet(res.data[0]["cohorts"])
+
+
 def get_scheduling_data():
     rooms = load_rooms()
     timeslots = load_timeslots()
     sections = load_section_details()
     activate_registrar_practice(load_registrar_practice())
+    activate_cohorts(load_student_cohorts())
 
     return {
         "rooms": rooms,
