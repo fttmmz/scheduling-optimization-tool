@@ -20,7 +20,8 @@ EXPECTED_ROSTER_COURSES = 4
 EXPECTED_DATA = "7ed48dd4f0efcec7"
 EXPECTED_ROOM_SCORES = "72cb020e43ac46b5"   # ml/data_registrar/hybrid/room_scores.csv
 EXPECTED_RL_MODEL = "768d423abd8a0f7b"      # ml/models_registrar/rl/fqiet_xgb_et280.json
-EXPECTED_GREEDY = {"unscheduled": 7, "hard": 1, "fitness": 0.9482}
+# 0 hard since the greedy sibling fix of 17 Nov 2026 (was 1 hard, 0.9482).
+EXPECTED_GREEDY = {"unscheduled": 7, "hard": 0, "fitness": 0.9492}
 
 failures = []
 

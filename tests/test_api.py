@@ -212,7 +212,7 @@ def client(fake):
 
 # ── Authentication ────────────────────────────────────────────────────────────
 
-PUBLIC = {"/", "/api/health", "/api/auth/login", "/api/auth/signup", "/api/auth/refresh"}
+PUBLIC = {"/", "/api/health", "/api/auth/login", "/api/auth/refresh"}
 
 
 def _protected_routes():
@@ -306,12 +306,12 @@ def test_refresh_with_a_bad_refresh_token_is_401(client):
     assert ok.status_code == 200 and ok.json()["access_token"] == "new-access"
 
 
-def test_signup_always_creates_an_instructor_even_if_the_client_asks_for_admin(client, fake):
-    r = client.post("/api/auth/signup",
-                    json={"email": "new@uni.test", "password": "pw123456", "role": "admin"})
-    assert r.status_code == 200
-    inserts = [w for w in fake.writes if w[0] == "insert" and w[1] == "user"]
-    assert len(inserts) == 1 and inserts[0][2]["role"] == "instructor"
+def test_there_is_no_open_signup(client, fake):
+    # Accounts are created by an admin script, never by a public form: an open signup
+    # gave any stranger a signed-in account that could read every schedule.
+    r = client.post("/api/auth/signup", json={"email": "new@uni.test", "password": "pw123456"})
+    assert r.status_code in (404, 405)
+    assert not [w for w in fake.writes if w[0] == "insert" and w[1] == "user"]
 
 
 # ── Optimize (synchronous) ────────────────────────────────────────────────────
@@ -321,7 +321,9 @@ def test_sync_greedy_returns_a_runnable_measured_timetable(client, scheduling_da
     assert r.status_code == 200
     t = r.json()["timetable"]
     assert t["conflicts"] == 0                                   # HARD conflicts
-    assert t["conflict_detail"]["hard"] == {"instructor": 0, "room": 0, "sibling": 0, "room_rules": 0}
+    assert t["conflict_detail"]["hard"] == {"instructor": 0, "room": 0, "sibling": 0, "room_rules": 0,
+                                            "student_cohorts": 0}   # 0: no cohorts loaded in tests
+    assert t["student_cohorts"] == {"active": False}
     assert t["scheduled"] + t["unscheduled"] == len(t["schedule"])
     assert 0 < t["fitness"] <= 1
     assert t["total_sections"] == len(scheduling_data["sections"])

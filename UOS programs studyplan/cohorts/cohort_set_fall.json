@@ -1,0 +1,5685 @@
+{
+ "built_at": "2026-12-14T13:46:06+00:00",
+ "season": "fall",
+ "streams": {
+  "men": [
+   "MAM",
+   "UOS"
+  ],
+  "women": [
+   "MAW",
+   "UOS"
+  ],
+  "medical": [
+   "MDM",
+   "UOS"
+  ]
+ },
+ "groups": {
+  "DEPT:Architectural-Engineering": [
+   401201,
+   404204,
+   404241,
+   404261,
+   404303,
+   404341,
+   404405,
+   404406,
+   404418,
+   404435,
+   404436,
+   404437,
+   404442,
+   404443,
+   404444,
+   404445,
+   404446,
+   404447,
+   404455,
+   404465,
+   404466,
+   404467,
+   404480,
+   404481,
+   404482,
+   404483,
+   404484,
+   404487,
+   1420101,
+   1420102,
+   1430115,
+   1430116,
+   1430117,
+   1440133,
+   1450103,
+   1501113
+  ],
+  "DEPT:Biomedical-Informatics": [
+   1427241,
+   1450250,
+   1501214,
+   1501341,
+   1501352,
+   1501365,
+   1501452,
+   1501454,
+   1501455,
+   1501457,
+   1501459,
+   1501490,
+   1501491,
+   1502201,
+   1502442
+  ],
+  "DEPT:Biotechnology": [
+   206105,
+   302120,
+   305110,
+   501254,
+   501258,
+   501359,
+   501370,
+   501463,
+   710109,
+   1450334,
+   1450399,
+   1450431,
+   1450436,
+   1450437,
+   1450451,
+   1450452,
+   1450492,
+   1450496
+  ],
+  "DEPT:Computer-Engineering": [
+   201105,
+   402330,
+   402341,
+   402353,
+   402354,
+   402437,
+   402442,
+   402444,
+   402446,
+   402447,
+   402448,
+   406320,
+   406321,
+   1501263,
+   1501440,
+   1502201,
+   1502300,
+   1502412,
+   1502413,
+   1502414,
+   1502416,
+   1502420,
+   1502422,
+   1502424,
+   1502425,
+   1502430,
+   1502443,
+   1502445,
+   1502449,
+   1502452,
+   1502454,
+   1502457,
+   1502458,
+   1502460,
+   1502462,
+   1502463,
+   1502464,
+   1502465,
+   1502493,
+   1502497
+  ],
+  "DEPT:Cybersecurity-Engineering": [
+   201105,
+   1502201,
+   1502300,
+   1502347,
+   1502442,
+   1502461,
+   1502470,
+   1502471,
+   1502473,
+   1502474,
+   1502483
+  ],
+  "DEPT:Early-Childhood": [
+   201203,
+   202113,
+   203103,
+   203114,
+   204111,
+   204372,
+   206101,
+   206110,
+   206113,
+   206143,
+   206144,
+   206145,
+   206211,
+   206215,
+   206319,
+   206414,
+   700310,
+   710109,
+   1502133
+  ],
+  "DEPT:Electrical-and-Electronics-Engineering": [
+   201105,
+   401301,
+   402410,
+   402411,
+   402415,
+   402420,
+   402421,
+   402430,
+   402434,
+   402436,
+   402437,
+   402441,
+   402442,
+   402444,
+   402446,
+   402447,
+   402448,
+   402449,
+   402450,
+   402452,
+   402454,
+   402455,
+   402460,
+   402461,
+   402462,
+   402463,
+   402464,
+   402493,
+   1502201
+  ],
+  "DEPT:Environmental-Health-Sciences": [
+   503261,
+   503462,
+   506465,
+   506467,
+   507250,
+   710109
+  ],
+  "DEPT:Finance": [
+   302250,
+   302350,
+   302461,
+   302476,
+   308253,
+   308255,
+   308334,
+   308336,
+   308354,
+   308356,
+   308430,
+   308433,
+   308434,
+   308450,
+   308452,
+   308453,
+   308454,
+   308459,
+   308460,
+   308461
+  ],
+  "DEPT:Foundations-of-Religion": [
+   103105,
+   103401,
+   104111,
+   104122,
+   104222,
+   104232,
+   104415,
+   201112,
+   202111,
+   601111
+  ],
+  "DEPT:International-Relations": [
+   101100,
+   201203,
+   202105,
+   202113,
+   203103,
+   203114,
+   204111,
+   204372,
+   205100,
+   205201,
+   205220,
+   205225,
+   205240,
+   205250,
+   205255,
+   205270,
+   205281,
+   205287,
+   205301,
+   205309,
+   205310,
+   205311,
+   205319,
+   205330,
+   205333,
+   205350,
+   205351,
+   205352,
+   205370,
+   205377,
+   205379,
+   205381,
+   205382,
+   205383,
+   205384,
+   205387,
+   205388,
+   205440,
+   205499,
+   206101,
+   700310,
+   710109
+  ],
+  "DEPT:Jurisprudence-and-its-Foundations": [
+   103105,
+   103222,
+   103312,
+   103324,
+   103326,
+   104415,
+   104419,
+   202111
+  ],
+  "DEPT:Law": [
+   103110,
+   103223,
+   103325,
+   301131,
+   601217,
+   601315,
+   601336,
+   601338,
+   601416,
+   601417,
+   601423,
+   602256,
+   602357,
+   700310,
+   710109,
+   1502233
+  ],
+  "DEPT:Mechanical-Engineering": [
+   202207,
+   401201,
+   402202,
+   402203,
+   402340,
+   402348,
+   406300,
+   406301,
+   406302,
+   408100,
+   408150,
+   408200,
+   408201,
+   408202,
+   408220,
+   408300,
+   408345,
+   408349,
+   408410,
+   408427,
+   408430,
+   408432,
+   408460,
+   408465,
+   408466,
+   408467,
+   408468,
+   408475,
+   408480,
+   408492,
+   700310,
+   710109,
+   1420101,
+   1420102,
+   1430115,
+   1430116,
+   1430117,
+   1430118,
+   1440098,
+   1440133,
+   1440261,
+   1501113,
+   1502233
+  ],
+  "DEPT:Mechatronics-and-Robotics-Engineering": [
+   402207,
+   402349,
+   402434,
+   402436,
+   405221,
+   408151,
+   408200,
+   408253,
+   408318,
+   408320,
+   408345,
+   408351,
+   408442,
+   408443,
+   408444,
+   408445,
+   408446,
+   408447,
+   408449,
+   408452,
+   408454,
+   408455,
+   408457,
+   1420101,
+   1420102,
+   1430115,
+   1430116,
+   1440133,
+   1440261,
+   1501113,
+   1502410,
+   1502416,
+   1502446
+  ],
+  "DEPT:Nuclear-Engineering": [
+   202102,
+   202207,
+   402202,
+   402255,
+   402256,
+   402340,
+   402348,
+   405221,
+   406200,
+   406202,
+   406300,
+   406301,
+   407200,
+   407300,
+   407304,
+   407306,
+   407401,
+   407402,
+   407403,
+   407450,
+   407453,
+   407454,
+   407455,
+   407456,
+   407457,
+   407458,
+   407459,
+   407470,
+   407490,
+   407491,
+   710109,
+   1420101,
+   1420102,
+   1430115,
+   1430116,
+   1440098,
+   1440133,
+   1440261,
+   1501116,
+   1502233
+  ],
+  "DEPT:Petroleum-Geosciences-and-Remote-Sensing": [
+   104101,
+   201105,
+   1411116,
+   1420101,
+   1420102,
+   1430110,
+   1430116,
+   1430211,
+   1440131,
+   1460222,
+   1460225,
+   1460226,
+   1460300,
+   1460301,
+   1460314,
+   1460324,
+   1460326,
+   1460414,
+   1460415,
+   1460421,
+   1460431,
+   1460432,
+   1501110
+  ],
+  "DEPT:Sociology": [
+   204154,
+   204184,
+   204215,
+   204223,
+   204226,
+   204246,
+   204333,
+   204335,
+   204372,
+   204378,
+   204413,
+   204417,
+   204418,
+   204463,
+   700310,
+   1502233
+  ],
+  "DEPT:Special-Education": [
+   201203,
+   202113,
+   203103,
+   203114,
+   204111,
+   204372,
+   206101,
+   206113,
+   206164,
+   206211,
+   206264,
+   206265,
+   206319,
+   206320,
+   206368,
+   206369,
+   206465,
+   1502133
+  ],
+  "UNIV_DOMAIN_G": [
+   103103,
+   103104,
+   104130,
+   201140,
+   202130,
+   203100,
+   203102,
+   203200,
+   204103,
+   206102,
+   206103,
+   302150,
+   308131,
+   308150,
+   601109,
+   602246,
+   700100,
+   800107,
+   800108,
+   900107,
+   1602100
+  ],
+  "UNIV_DOMAIN_H": [
+   401142,
+   406102,
+   503101,
+   505100,
+   505101,
+   507101,
+   1430101,
+   1450100
+  ]
+ },
+ "cohorts": [
+  {
+   "program": "Accounting",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301120,
+    302160,
+    302170,
+    308151,
+    1440100,
+    1503130
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Accounting",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301211,
+    302250,
+    302262,
+    308230,
+    308252,
+    308253,
+    1440264,
+    1503230,
+    1503231
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Accounting",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301310,
+    301321,
+    301322,
+    301324,
+    301325,
+    301327,
+    301329,
+    301343,
+    302340,
+    302341,
+    302344,
+    302345,
+    302346,
+    302350,
+    302360,
+    302361,
+    302362,
+    302363,
+    302365,
+    302366,
+    302367,
+    302369,
+    302370,
+    302371,
+    302372,
+    302373,
+    302374,
+    302376,
+    302377,
+    302381,
+    302382,
+    302386,
+    302387,
+    302391,
+    302392,
+    308331,
+    308332,
+    308334,
+    308351,
+    308352,
+    308355,
+    308361,
+    308362,
+    308365,
+    1503330,
+    1503332,
+    1503333,
+    1503334,
+    1503347
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Accounting",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301414,
+    301416,
+    301420,
+    301421,
+    301425,
+    301426,
+    301428,
+    301429,
+    301430,
+    301435,
+    301436,
+    302441,
+    302443,
+    302460,
+    302461,
+    302462,
+    302463,
+    302464,
+    302465,
+    302467,
+    302468,
+    302470,
+    302471,
+    302472,
+    302474,
+    302476,
+    302485,
+    302488,
+    302493,
+    308430,
+    308431,
+    308450,
+    308452,
+    308453,
+    308455,
+    308461,
+    1503430,
+    1503431,
+    1503441,
+    1503446
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Applied-Physics",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1420101,
+    1420102,
+    1420103,
+    1420104,
+    1430100,
+    1430110,
+    1430116,
+    1430117,
+    1430118,
+    1440131,
+    1440161,
+    1501116
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Applied-Physics",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1430201,
+    1430202,
+    1430211,
+    1430212,
+    1430221,
+    1430241,
+    1430251,
+    1430252,
+    1430261,
+    1430281,
+    1430283,
+    1440261
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Applied-Physics",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1430301,
+    1430302,
+    1430323,
+    1430324,
+    1430331,
+    1430332,
+    1430333,
+    1430353,
+    1430361,
+    1430362
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Applied-Physics",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1430401,
+    1430433,
+    1430441,
+    1430442,
+    1430443,
+    1430471,
+    1430472,
+    1430481,
+    1430482,
+    1430483,
+    1430484,
+    1430485,
+    1430486,
+    1430487,
+    1430489,
+    1430491,
+    1430492
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Arabic-Language-and-Literature",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    201102,
+    201105,
+    201112,
+    201125,
+    201126,
+    202111,
+    204102,
+    710109,
+    1501101
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Arabic-Language-and-Literature",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    201203,
+    201210,
+    201211,
+    201212,
+    201214,
+    201220,
+    201231,
+    201233,
+    201235,
+    302200,
+    1502233
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Arabic-Language-and-Literature",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    201313,
+    201314,
+    201318,
+    201319,
+    201331,
+    201332,
+    201333,
+    201334,
+    201340,
+    201351,
+    201352,
+    201353,
+    201354,
+    201361,
+    201362,
+    201363
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Arabic-Language-and-Literature",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    201413,
+    201421,
+    201422,
+    201424,
+    201426,
+    201427,
+    201434,
+    201441,
+    201442,
+    201443,
+    201444,
+    201446,
+    201447,
+    201490,
+    201491
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Architectural-Engineering",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    404100,
+    1430115,
+    1430116,
+    1440133,
+    1440151
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Architectural-Engineering",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    401201,
+    404201,
+    404221,
+    404261,
+    1450103
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Architectural-Engineering",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    404311,
+    404321,
+    404331,
+    404441,
+    1430102
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Architectural-Engineering",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    202207,
+    404341,
+    404417,
+    404421
+   ],
+   "groups": [
+    "DEPT:Architectural-Engineering"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Architectural-Engineering",
+   "year": 5,
+   "term": 9,
+   "rule": "combination",
+   "courses": [
+    204102,
+    401301,
+    401343,
+    404401,
+    404491
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Artificial-Intelligence",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1440131,
+    1440132,
+    1501116
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Artificial-Intelligence",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202227,
+    1440211,
+    1440281,
+    1501211,
+    1501215,
+    1501220,
+    1501263,
+    1501279
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Artificial-Intelligence",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1501315,
+    1501329,
+    1501330,
+    1501331,
+    1501352,
+    1501364,
+    1501366,
+    1501371,
+    1501387,
+    1501388,
+    1501390
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Artificial-Intelligence",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1501431,
+    1501433,
+    1501439,
+    1501447,
+    1501459,
+    1501498
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Audiology-and-Speech-Language-Pathology",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    201102,
+    202121,
+    500150,
+    500161,
+    1426155
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Audiology-and-Speech-Language-Pathology",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    302200,
+    504252,
+    508251,
+    508253,
+    508254,
+    508255
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Audiology-and-Speech-Language-Pathology",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    508351,
+    508352,
+    508353,
+    508354,
+    508355,
+    508357,
+    508358
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Audiology-and-Speech-Language-Pathology",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    500450,
+    508451,
+    508452,
+    508453,
+    508454,
+    508455,
+    508456
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Biomedical-Informatics",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    201102,
+    202112,
+    1440131,
+    1450101,
+    1450107,
+    1501100
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Biomedical-Informatics",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    104100,
+    302200,
+    1450102,
+    1501211,
+    1501279
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Biomedical-Informatics",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    900324,
+    1450302,
+    1450303,
+    1501263,
+    1501330,
+    1501332
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Biomedical-Informatics",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    900307,
+    1501435,
+    1501497
+   ],
+   "groups": [
+    "DEPT:Biomedical-Informatics",
+    "DEPT:Biomedical-Informatics"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Biotechnology",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    104100,
+    201102,
+    201105,
+    202112,
+    1426155,
+    1450101,
+    1450107
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Biotechnology",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    302200,
+    504252,
+    1411116,
+    1426217,
+    1450201
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Biotechnology",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    1450331,
+    1450332,
+    1450333,
+    1450336,
+    1450341,
+    1450342
+   ],
+   "groups": [
+    "DEPT:Biotechnology"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Biotechnology",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    104100,
+    1410100,
+    1450431,
+    1450436,
+    1450451,
+    1450452
+   ],
+   "groups": [
+    "DEPT:Biotechnology",
+    "DEPT:Biotechnology"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Human-Resource-Management",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301120,
+    302160,
+    302170,
+    308151,
+    1440100,
+    1503130
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Human-Resource-Management",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301211,
+    302200,
+    302250,
+    302254,
+    302262,
+    302280,
+    308230,
+    308252,
+    308253,
+    1440264,
+    1503211,
+    1503228,
+    1503230,
+    1503231
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Human-Resource-Management",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301310,
+    301321,
+    301322,
+    301324,
+    301325,
+    301327,
+    301343,
+    302340,
+    302341,
+    302344,
+    302345,
+    302346,
+    302350,
+    302354,
+    302360,
+    302361,
+    302362,
+    302363,
+    302364,
+    302365,
+    302366,
+    302367,
+    302369,
+    302370,
+    302371,
+    302372,
+    302373,
+    302374,
+    302376,
+    302377,
+    302381,
+    302382,
+    302383,
+    302387,
+    302388,
+    302389,
+    302390,
+    302391,
+    302392,
+    308331,
+    308332,
+    308334,
+    308351,
+    308352,
+    308355,
+    308361,
+    308362,
+    308365,
+    1503330,
+    1503332,
+    1503333,
+    1503334,
+    1503347
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Human-Resource-Management",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301414,
+    301420,
+    301421,
+    301425,
+    301426,
+    301428,
+    301429,
+    302441,
+    302443,
+    302454,
+    302455,
+    302460,
+    302461,
+    302462,
+    302463,
+    302464,
+    302465,
+    302467,
+    302468,
+    302470,
+    302471,
+    302472,
+    302474,
+    302476,
+    302485,
+    302488,
+    302493,
+    308430,
+    308431,
+    308450,
+    308452,
+    308453,
+    308455,
+    308461,
+    1503430,
+    1503431,
+    1503441,
+    1503446
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Management",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301120,
+    302160,
+    302170,
+    308151,
+    1440100,
+    1503130
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Management",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301211,
+    302200,
+    302250,
+    302254,
+    302260,
+    302262,
+    302280,
+    308230,
+    308252,
+    308253,
+    1440264,
+    1503211,
+    1503228,
+    1503230,
+    1503231
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Management",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301310,
+    301321,
+    301322,
+    301324,
+    301325,
+    301327,
+    301343,
+    302340,
+    302341,
+    302344,
+    302345,
+    302346,
+    302350,
+    302360,
+    302361,
+    302362,
+    302363,
+    302365,
+    302366,
+    302367,
+    302369,
+    302370,
+    302371,
+    302372,
+    302373,
+    302374,
+    302376,
+    302377,
+    302378,
+    302382,
+    302383,
+    302387,
+    302388,
+    302389,
+    302391,
+    302392,
+    308331,
+    308332,
+    308334,
+    308351,
+    308352,
+    308355,
+    308361,
+    308362,
+    308365,
+    1503330,
+    1503332,
+    1503333,
+    1503334,
+    1503347
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Management",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301414,
+    301420,
+    301421,
+    301425,
+    301426,
+    301428,
+    301429,
+    302441,
+    302443,
+    302454,
+    302455,
+    302460,
+    302461,
+    302462,
+    302463,
+    302464,
+    302465,
+    302466,
+    302467,
+    302468,
+    302470,
+    302471,
+    302472,
+    302474,
+    302476,
+    302485,
+    302488,
+    302493,
+    308430,
+    308431,
+    308450,
+    308452,
+    308453,
+    308455,
+    308461,
+    1503430,
+    1503431,
+    1503441,
+    1503446
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Marketing",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301120,
+    302160,
+    302170,
+    308151,
+    1440100,
+    1503130
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Marketing",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301211,
+    302200,
+    302250,
+    302262,
+    302280,
+    308230,
+    308252,
+    308253,
+    1440264,
+    1503230,
+    1503231
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Marketing",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301310,
+    301321,
+    301322,
+    301324,
+    301325,
+    301327,
+    301343,
+    302340,
+    302341,
+    302344,
+    302345,
+    302346,
+    302350,
+    302354,
+    302360,
+    302361,
+    302362,
+    302363,
+    302365,
+    302366,
+    302367,
+    302369,
+    302370,
+    302371,
+    302375,
+    302377,
+    302381,
+    302382,
+    302391,
+    302392,
+    308331,
+    308332,
+    308334,
+    308351,
+    308352,
+    308355,
+    308361,
+    308362,
+    308365,
+    1503330,
+    1503332,
+    1503333,
+    1503334,
+    1503347
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Business-Administration-Marketing",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301414,
+    301420,
+    301421,
+    301425,
+    301426,
+    301428,
+    301429,
+    302441,
+    302443,
+    302454,
+    302455,
+    302460,
+    302461,
+    302462,
+    302463,
+    302464,
+    302465,
+    302467,
+    302468,
+    302485,
+    302488,
+    302493,
+    308430,
+    308431,
+    308450,
+    308452,
+    308453,
+    308455,
+    308461,
+    1503430,
+    1503431,
+    1503441,
+    1503446
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Chemical-and-Water-Desalination-Engineering",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    408171,
+    1420103
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Chemical-and-Water-Desalination-Engineering",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    405221,
+    408273,
+    408275,
+    408276,
+    408277,
+    408280,
+    408283,
+    408284,
+    408285,
+    408286,
+    408287,
+    408288,
+    408289,
+    1420201,
+    1420202
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Chemical-and-Water-Desalination-Engineering",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    408370,
+    408372,
+    408379,
+    408380,
+    408381,
+    408382,
+    408384,
+    408385,
+    408386,
+    408387
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Chemical-and-Water-Desalination-Engineering",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    408471,
+    408478,
+    408479,
+    408496,
+    408498,
+    408499
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Chemistry",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1420101,
+    1420102,
+    1420103,
+    1420104
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Chemistry",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1420211,
+    1420212,
+    1420217,
+    1420218,
+    1420221,
+    1420222,
+    1420241,
+    1420242
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Chemistry",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1420311,
+    1420322,
+    1420323,
+    1420331,
+    1420332,
+    1420333,
+    1420341,
+    1420342,
+    1420361,
+    1420391
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Chemistry",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1420410,
+    1420412,
+    1420420,
+    1420423,
+    1420429,
+    1420433,
+    1420440,
+    1420441,
+    1420442,
+    1420451,
+    1420452,
+    1420453,
+    1420454,
+    1420455,
+    1420460,
+    1420490
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Civil-Engineering",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    201102,
+    202112,
+    204102,
+    401103,
+    401104,
+    1420101,
+    1420102,
+    1430115,
+    1430116,
+    1430117,
+    1440133,
+    1440161,
+    1450103,
+    1501100,
+    1501117
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Civil-Engineering",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202207,
+    302200,
+    401201,
+    401202,
+    401222,
+    401225,
+    401233,
+    401234,
+    401244,
+    1440261,
+    1440281
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Civil-Engineering",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    401301,
+    401305,
+    401310,
+    401315,
+    401321,
+    401343,
+    401344,
+    401345,
+    401346,
+    401351,
+    401355,
+    401358
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Civil-Engineering",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    401418,
+    401425,
+    401426,
+    401428,
+    401437,
+    401444,
+    401445,
+    401447,
+    401448,
+    401449,
+    401451,
+    401466,
+    401467,
+    401488,
+    401489,
+    401493,
+    401494,
+    401498,
+    401499
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Clinical-Nutrition-and-Dietetics",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    201102,
+    202121,
+    500150,
+    500160,
+    500161,
+    1411100,
+    1426155,
+    1430107
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Clinical-Nutrition-and-Dietetics",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    501257,
+    501260,
+    503263,
+    504252,
+    507250,
+    507260,
+    507261,
+    507262,
+    507263,
+    1426217
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Clinical-Nutrition-and-Dietetics",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    504362,
+    507350,
+    507351,
+    507352,
+    507353,
+    507360,
+    507361,
+    507362
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Clinical-Nutrition-and-Dietetics",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    500450,
+    503462,
+    507400,
+    507405,
+    507437,
+    507450,
+    507451,
+    507452,
+    507453,
+    507460,
+    507461,
+    507462
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Communication--Digital-Media-Design",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    201102,
+    202111,
+    204102,
+    800100,
+    1501101
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Communication--Digital-Media-Design",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302200,
+    806261
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Communication--Digital-Media-Design",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    806361
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Communication--Digital-Media-Design",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    806460,
+    806465
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Communication--Electronic-Journalism",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    201102,
+    202111,
+    204102,
+    800100,
+    1501101
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Communication--Electronic-Journalism",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302200,
+    800212,
+    806241,
+    806243,
+    806245
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Communication--Electronic-Journalism",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    806445,
+    806449
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Communication-Radio-and-Television",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    201102,
+    202111,
+    204102,
+    800100,
+    1501101
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Communication-Radio-and-Television",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302200,
+    806251
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Communication-Radio-and-Television",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    806353,
+    806355
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Communication-Radio-and-Television",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    806451,
+    806453,
+    806455,
+    806459
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Computer-Engineering",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    104100,
+    201102,
+    202112,
+    1430115,
+    1430116,
+    1440133
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Computer-Engineering",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    402202,
+    402203,
+    1440261,
+    1501211,
+    1502111,
+    1502201
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Computer-Engineering",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    402340,
+    402346,
+    1501352,
+    1502326,
+    1502346
+   ],
+   "groups": [
+    "DEPT:Computer-Engineering"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Computer-Engineering",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    302200,
+    1420101,
+    1502410,
+    1502491
+   ],
+   "groups": [
+    "DEPT:Computer-Engineering",
+    "UNIV_DOMAIN_G"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Computer-Science",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    201102,
+    1430110,
+    1430116,
+    1440131,
+    1501100
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Computer-Science",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    104100,
+    1440281,
+    1501211,
+    1501279,
+    1502201
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Computer-Science",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    202227,
+    1501263,
+    1501330,
+    1501366,
+    1501371
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Computer-Science",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    1501322,
+    1501454,
+    1501459,
+    1501494
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Cybersecurity-Engineering",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    104100,
+    201102,
+    202112,
+    1430115,
+    1430116,
+    1440133
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Cybersecurity-Engineering",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    1440261,
+    1501211,
+    1502111,
+    1502201,
+    1502250
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Cybersecurity-Engineering",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    402340,
+    1502251,
+    1502326,
+    1502340,
+    1502346,
+    1502370
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Cybersecurity-Engineering",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    1502483
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Cybersecurity-Engineering",
+   "year": 5,
+   "term": 9,
+   "rule": "combination",
+   "courses": [
+    204102,
+    302200,
+    1502300,
+    1502495
+   ],
+   "groups": [
+    "DEPT:Cybersecurity-Engineering",
+    "DEPT:Cybersecurity-Engineering"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Early-Childhood",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    201102,
+    206109,
+    206111,
+    206141,
+    206213,
+    206214
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Early-Childhood",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    104100,
+    206216,
+    206316,
+    206318,
+    206340
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Early-Childhood",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    206331,
+    206332,
+    206333,
+    206413,
+    206416
+   ],
+   "groups": [
+    "DEPT:Early-Childhood"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Early-Childhood",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    206417,
+    206431
+   ],
+   "groups": [
+    "DEPT:Early-Childhood"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Economics",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301120,
+    302160,
+    302170,
+    308151,
+    1440100,
+    1503130
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Economics",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301211,
+    302250,
+    302254,
+    302262,
+    308230,
+    308232,
+    308252,
+    308254,
+    1440264,
+    1503211,
+    1503228,
+    1503230,
+    1503231
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Economics",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301310,
+    301321,
+    301322,
+    301324,
+    301325,
+    301327,
+    301343,
+    302340,
+    302341,
+    302344,
+    302345,
+    302346,
+    302350,
+    302360,
+    302361,
+    302362,
+    302363,
+    302365,
+    302366,
+    302367,
+    302369,
+    302370,
+    302371,
+    302372,
+    302373,
+    302374,
+    302376,
+    302377,
+    302381,
+    302382,
+    302383,
+    302387,
+    302388,
+    302389,
+    302391,
+    302392,
+    308331,
+    308332,
+    308334,
+    308351,
+    308352,
+    308355,
+    308361,
+    308362,
+    308365,
+    1503330,
+    1503332,
+    1503333,
+    1503334,
+    1503347
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Economics",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301414,
+    301420,
+    301421,
+    301425,
+    301426,
+    301428,
+    301429,
+    302441,
+    302443,
+    302460,
+    302461,
+    302462,
+    302463,
+    302464,
+    302465,
+    302467,
+    302468,
+    302470,
+    302471,
+    302472,
+    302474,
+    302476,
+    302485,
+    302488,
+    302493,
+    308430,
+    308431,
+    308450,
+    308451,
+    308456,
+    308457,
+    308458,
+    308461,
+    1503430,
+    1503431,
+    1503441,
+    1503446
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Electrical-and-Electronics-Engineering",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    201102,
+    202112,
+    1411102,
+    1420101,
+    1420102,
+    1430115,
+    1430116,
+    1430118,
+    1440133
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Electrical-and-Electronics-Engineering",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    204102,
+    402202,
+    402203,
+    1440261,
+    1440262,
+    1502201
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Electrical-and-Electronics-Engineering",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    302200,
+    402310,
+    402311,
+    402340,
+    402341,
+    402346,
+    402353,
+    402354
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Electrical-and-Electronics-Engineering",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    402495,
+    1502337
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Electrical-and-Electronics-Engineering",
+   "year": 5,
+   "term": 9,
+   "rule": "combination",
+   "courses": [
+    401301,
+    402492
+   ],
+   "groups": [
+    "UNIV_DOMAIN_H",
+    "DEPT:Electrical-and-Electronics-Engineering",
+    "DEPT:Electrical-and-Electronics-Engineering",
+    "DEPT:Electrical-and-Electronics-Engineering"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "English-Language-and-Literature",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202108,
+    202109,
+    202110,
+    202111,
+    202112,
+    202113,
+    202114,
+    202121
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "English-Language-and-Literature",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202207,
+    202212,
+    202213,
+    202218,
+    202221,
+    202222,
+    202223,
+    202226,
+    202227,
+    202230,
+    202231,
+    202232
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "English-Language-and-Literature",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202310,
+    202311,
+    202320,
+    202322,
+    202323,
+    202331,
+    202332,
+    202333,
+    202334,
+    202340,
+    202341
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "English-Language-and-Literature",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202421,
+    202422,
+    202424,
+    202425,
+    202430,
+    202431,
+    202432,
+    202434,
+    202441,
+    202445,
+    202446,
+    202447,
+    202448,
+    202449,
+    202450,
+    202490
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "English-Language-and-Literature",
+   "year": 5,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202501
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Environmental-Health-Sciences",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    201102,
+    202121,
+    500150,
+    500161,
+    1426155
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Environmental-Health-Sciences",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    204102,
+    302200,
+    501257,
+    503263,
+    506250,
+    506261,
+    506262,
+    506263,
+    506264,
+    1426215,
+    1440163
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Environmental-Health-Sciences",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    504252,
+    506350,
+    506351,
+    506352,
+    506353
+   ],
+   "groups": [
+    "UNIV_DOMAIN_H"
+   ],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Environmental-Health-Sciences",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    500450,
+    506452,
+    506454,
+    506455,
+    506456
+   ],
+   "groups": [
+    "DEPT:Environmental-Health-Sciences"
+   ],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Family-Counseling-and-Guidance",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    104100,
+    201102,
+    206101,
+    206103,
+    206203
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Family-Counseling-and-Guidance",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    206303,
+    206305,
+    206401,
+    302200
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Family-Counseling-and-Guidance",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    103231,
+    103234,
+    206407,
+    206409,
+    1501101
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Family-Counseling-and-Guidance",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    807322
+   ],
+   "groups": [
+    "UNIV_DOMAIN_G"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Finance",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    301120,
+    302160
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Finance",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    301211,
+    308230,
+    308251,
+    1440162,
+    1440264
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Finance",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    302350,
+    302361,
+    308361,
+    308365
+   ],
+   "groups": [
+    "DEPT:Finance",
+    "DEPT:Finance"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Finance",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    302461,
+    308430
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Foundations-of-Religion",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    103105,
+    104111,
+    104122,
+    201102,
+    202111
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Foundations-of-Religion",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    103206,
+    103222,
+    104221,
+    104222,
+    104231,
+    104232
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Foundations-of-Religion",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    103223,
+    103322,
+    104421,
+    201112
+   ],
+   "groups": [
+    "DEPT:Foundations-of-Religion",
+    "UNIV_DOMAIN_H"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Foundations-of-Religion",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    103324,
+    104220,
+    104414,
+    104433,
+    302200
+   ],
+   "groups": [
+    "DEPT:Foundations-of-Religion"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "French-Language-and-Literature",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202163,
+    202164,
+    202165,
+    202166
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "French-Language-and-Literature",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202261,
+    202262,
+    202263,
+    202264,
+    202265,
+    202266
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "French-Language-and-Literature",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202360,
+    202362,
+    202363,
+    202364,
+    202365,
+    202366,
+    202367
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "French-Language-and-Literature",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202460,
+    202461,
+    202462,
+    202491
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Healthcare-Management",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301120
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Healthcare-Management",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302254,
+    308230,
+    504250,
+    504251,
+    504260,
+    504261,
+    504262,
+    504263
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Healthcare-Management",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302368,
+    504350,
+    504351,
+    504352,
+    504353,
+    504354,
+    504360,
+    504361,
+    504362,
+    506352
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Healthcare-Management",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    503462,
+    504450,
+    504451,
+    504452,
+    504453,
+    504460,
+    504461,
+    504462
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "History-and-Islamic-Civilization",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    203103,
+    203110,
+    203111,
+    203112,
+    203114,
+    203120,
+    203121
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "History-and-Islamic-Civilization",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    200201,
+    203220,
+    203221,
+    203222,
+    203230,
+    203240,
+    203241
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "History-and-Islamic-Civilization",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    203319,
+    203320,
+    203321,
+    203322,
+    203323,
+    203330,
+    203331,
+    203334,
+    203341,
+    203344,
+    203345,
+    203346
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "History-and-Islamic-Civilization",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    203420,
+    203421,
+    203430,
+    203431,
+    203440,
+    203442,
+    203443,
+    203490,
+    804404
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "History-and-Islamic-Civilization-Tourism-Guidance",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    201102,
+    202111,
+    202113,
+    203110,
+    203111,
+    203112,
+    203114,
+    203120,
+    203129,
+    203150,
+    203155,
+    204111
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "History-and-Islamic-Civilization-Tourism-Guidance",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    201203,
+    203221,
+    203241,
+    203242,
+    203256,
+    302200
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "History-and-Islamic-Civilization-Tourism-Guidance",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    203319,
+    203321,
+    203323,
+    203324,
+    203330,
+    203341,
+    203344,
+    203345,
+    203346,
+    203347,
+    203351,
+    203352,
+    203355,
+    203369
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "History-and-Islamic-Civilization-Tourism-Guidance",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    203425,
+    203433,
+    203440,
+    203442,
+    203443,
+    203459,
+    203461,
+    203462,
+    203463,
+    203464,
+    203465,
+    203467,
+    203468
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Industrial-Engineering-and-Engineering-Management",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104101,
+    201102,
+    202112,
+    301150,
+    302160,
+    405102,
+    405103,
+    1420101,
+    1420102,
+    1430115,
+    1430116,
+    1430117,
+    1430118,
+    1440133,
+    1440161,
+    1501100,
+    1501113
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Industrial-Engineering-and-Engineering-Management",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    202207,
+    301215,
+    302200,
+    402207,
+    405202,
+    405221,
+    405262,
+    1440211,
+    1440261
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Industrial-Engineering-and-Engineering-Management",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    401301,
+    405312,
+    405322,
+    405323,
+    405325,
+    405341,
+    405361
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Industrial-Engineering-and-Engineering-Management",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    405431,
+    405432,
+    405433,
+    405440,
+    405442,
+    405464,
+    405490,
+    405491,
+    405492,
+    405497,
+    405498
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Information-Systems",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301120,
+    302160,
+    302170,
+    308151,
+    1440100,
+    1503130
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Information-Systems",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301211,
+    302250,
+    302262,
+    308230,
+    308252,
+    1440264,
+    1503230,
+    1503231
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Information-Systems",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302350,
+    302361,
+    1503330,
+    1503332,
+    1503333,
+    1503334,
+    1503347
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Information-Systems",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302461,
+    302467,
+    1503430,
+    1503431,
+    1503437,
+    1503439,
+    1503441,
+    1503446
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Information-Technology-Multimedia",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    1440131,
+    1501100,
+    1501114,
+    1501240
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Information-Technology-Multimedia",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    104100,
+    204102,
+    1501214,
+    1501244
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Information-Technology-Multimedia",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    1501263,
+    1501330,
+    1501341,
+    1501342
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Information-Technology-Multimedia",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    1501444,
+    1501459,
+    1501465,
+    1501496,
+    1503431
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "International-Relations",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    104100,
+    201102,
+    202105,
+    205101
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "International-Relations",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    205200,
+    205204
+   ],
+   "groups": [
+    "DEPT:International-Relations"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "International-Relations",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    1601300,
+    1601325
+   ],
+   "groups": [
+    "DEPT:International-Relations",
+    "DEPT:International-Relations",
+    "DEPT:International-Relations"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Jurisprudence-and-its-Foundations",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    103105,
+    104111,
+    104122,
+    201102,
+    202111
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Jurisprudence-and-its-Foundations",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    103206,
+    103222,
+    103322,
+    104221,
+    104231,
+    201112
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Jurisprudence-and-its-Foundations",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    103223,
+    103312,
+    103324,
+    103326,
+    104421,
+    601111
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Jurisprudence-and-its-Foundations",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    103325,
+    103422,
+    104433
+   ],
+   "groups": [
+    "DEPT:Jurisprudence-and-its-Foundations",
+    "UNIV_DOMAIN_G"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Law",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    104100,
+    201102,
+    202111,
+    601111,
+    1501101
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Law",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    301150,
+    302200,
+    601215,
+    601216,
+    602245,
+    602254,
+    602255
+   ],
+   "groups": [
+    "UNIV_DOMAIN_G"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Law",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    601315,
+    601321,
+    601322,
+    601333,
+    601336,
+    602349,
+    602357,
+    602372
+   ],
+   "groups": [
+    "UNIV_DOMAIN_H"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Law",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    103110,
+    601434,
+    602347,
+    602454,
+    602460
+   ],
+   "groups": [
+    "DEPT:Law"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Law-in-English",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    104100,
+    201102,
+    202111,
+    605101,
+    1501100
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Law-in-English",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    605211,
+    606181,
+    606252,
+    606286
+   ],
+   "groups": [
+    "UNIV_DOMAIN_G"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Law-in-English",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    605312,
+    605321,
+    605322,
+    606353,
+    606362
+   ],
+   "groups": [
+    "UNIV_DOMAIN_H"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mass-Communication",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    201102,
+    202110,
+    202112,
+    204102,
+    205111,
+    302160,
+    302170,
+    808100,
+    808102,
+    1501100
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mass-Communication",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    204202,
+    302200,
+    302254,
+    302262,
+    302280,
+    503263,
+    808201,
+    808205,
+    808214,
+    808215,
+    808221,
+    808232,
+    808233,
+    1501242
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mass-Communication",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302363,
+    302370,
+    302375,
+    808300,
+    808301,
+    808305,
+    808307,
+    808315,
+    808323,
+    808324,
+    808325,
+    808331,
+    808345,
+    1601340
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mass-Communication",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    808401,
+    808411,
+    808413,
+    808414,
+    808421,
+    808422,
+    808423,
+    808443,
+    808445,
+    808447
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mathematics",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1440131,
+    1440132
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mathematics",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1411246,
+    1411263,
+    1440211,
+    1440231,
+    1440232,
+    1440233,
+    1440235,
+    1440241,
+    1440251,
+    1440281,
+    1501211,
+    1501215
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mathematics",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1440311,
+    1440312,
+    1440331,
+    1440332,
+    1440371,
+    1440372,
+    1440381,
+    1440391
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mathematics",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1440411,
+    1440421,
+    1440451,
+    1440471,
+    1440492
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mechanical-Engineering",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    202112,
+    408100,
+    1420101,
+    1420102,
+    1430115,
+    1430116,
+    1440133
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mechanical-Engineering",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    201102,
+    402202,
+    406302,
+    408200,
+    408201,
+    1440261
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mechanical-Engineering",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    202207,
+    302200,
+    402340,
+    402348,
+    406300,
+    406301,
+    408490
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mechanical-Engineering",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    401301,
+    408420,
+    408432,
+    408491
+   ],
+   "groups": [
+    "DEPT:Mechanical-Engineering",
+    "UNIV_DOMAIN_G"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mechatronics-and-Robotics-Engineering",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    202112,
+    408151,
+    1420101,
+    1420102,
+    1430115,
+    1430116,
+    1440133
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mechatronics-and-Robotics-Engineering",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    201102,
+    402207,
+    408200,
+    408253,
+    1440261,
+    1501113
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mechatronics-and-Robotics-Engineering",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    332200,
+    405221,
+    408318,
+    408351,
+    1502244
+   ],
+   "groups": [
+    "DEPT:Mechatronics-and-Robotics-Engineering"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Mechatronics-and-Robotics-Engineering",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    402434,
+    402436,
+    408345,
+    408442,
+    408451,
+    408453,
+    408455,
+    408457,
+    1502410
+   ],
+   "groups": [
+    "UNIV_DOMAIN_H",
+    "DEPT:Mechatronics-and-Robotics-Engineering",
+    "UNIV_DOMAIN_H",
+    "DEPT:Mechatronics-and-Robotics-Engineering",
+    "DEPT:Mechatronics-and-Robotics-Engineering",
+    "DEPT:Mechatronics-and-Robotics-Engineering"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Medical-Diagnostic-Imaging",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    502254,
+    502256,
+    502258,
+    502264,
+    502266,
+    502269,
+    504252
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Medical-Diagnostic-Imaging",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    502356,
+    502358,
+    502359,
+    502362,
+    502366,
+    502367,
+    502369,
+    502372
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Medical-Diagnostic-Imaging",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    500450,
+    502452,
+    502455,
+    502457,
+    502459,
+    502466,
+    502467,
+    502472,
+    502473
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Medical-Laboratory-Sciences",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    201102,
+    202121,
+    500150,
+    500161,
+    1426155
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Medical-Laboratory-Sciences",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    501253,
+    501254,
+    501258,
+    1426217,
+    1440163
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Medical-Laboratory-Sciences",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    501359,
+    501370,
+    501371,
+    501372,
+    504252
+   ],
+   "groups": [
+    "UNIV_DOMAIN_G"
+   ],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Medical-Laboratory-Sciences",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    500450,
+    501451,
+    501452,
+    501453,
+    501454
+   ],
+   "groups": [
+    "UNIV_DOMAIN_H"
+   ],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Nuclear-Engineering",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    202112,
+    1420101,
+    1420102,
+    1430115,
+    1430116,
+    1440133,
+    1501100
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Nuclear-Engineering",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    202102,
+    402202,
+    405221,
+    406200,
+    407200,
+    1440261
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Nuclear-Engineering",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    302200,
+    402340,
+    402348,
+    406300,
+    406301,
+    407300,
+    407306,
+    407490
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Nuclear-Engineering",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    202207,
+    407401,
+    407402,
+    407403,
+    407491
+   ],
+   "groups": [
+    "DEPT:Nuclear-Engineering"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Nursing",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    500150,
+    500160
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Nursing",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    501257,
+    503251,
+    503252,
+    503253,
+    503260,
+    503261,
+    503262,
+    503263,
+    504252
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Nursing",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    503350,
+    503351,
+    503352,
+    503353,
+    503361,
+    503362,
+    503363,
+    503364
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Nursing",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    500450,
+    503451,
+    503452,
+    503453,
+    503454,
+    503460,
+    503461,
+    503462,
+    503463,
+    503468
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Petroleum-Geosciences-and-Remote-Sensing",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    201102,
+    201105,
+    202112,
+    202207,
+    1430110,
+    1430116,
+    1440131
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Petroleum-Geosciences-and-Remote-Sensing",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    104101,
+    1411116,
+    1460220,
+    1460221,
+    1460230
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Petroleum-Geosciences-and-Remote-Sensing",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    1460310,
+    1460312,
+    1460320
+   ],
+   "groups": [
+    "DEPT:Petroleum-Geosciences-and-Remote-Sensing",
+    "DEPT:Petroleum-Geosciences-and-Remote-Sensing"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Petroleum-Geosciences-and-Remote-Sensing",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    1460322,
+    1460401,
+    1460402,
+    1460413,
+    1460420
+   ],
+   "groups": [
+    "UNIV_DOMAIN_G"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Pharmacy",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    201102,
+    202121,
+    204102,
+    710109,
+    1101113,
+    1101120,
+    1102114,
+    1102120,
+    1103110,
+    1103121,
+    1501100
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Pharmacy",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302200,
+    1101230,
+    1101240,
+    1101249,
+    1102230,
+    1102240,
+    1103230,
+    1103240,
+    1104230,
+    1104240
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Pharmacy",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1101350,
+    1101360,
+    1102350,
+    1102359,
+    1102360,
+    1102369,
+    1103350,
+    1104353,
+    1104354,
+    1104359,
+    1104360,
+    1104368,
+    1104369,
+    1104378
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Pharmacy",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1101480,
+    1102470,
+    1102480,
+    1102489,
+    1103470,
+    1103479,
+    1103480,
+    1104464,
+    1104470,
+    1104477,
+    1104479,
+    1104480,
+    1104488,
+    1104489
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Pharmacy",
+   "year": 5,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    1100599,
+    1101590,
+    1101591,
+    1101599,
+    1103590,
+    1103595,
+    1103599,
+    1104501,
+    1104502,
+    1104503,
+    1104504,
+    1104590,
+    1104595,
+    1104596,
+    1104597,
+    1104598,
+    1104599
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Physiotherapy",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    502265,
+    503253,
+    503262,
+    505250,
+    505251,
+    505252,
+    505253,
+    505254,
+    505260,
+    505261,
+    505262,
+    505263,
+    505264,
+    505265,
+    505266
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Physiotherapy",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    505350,
+    505351,
+    505352,
+    505353,
+    505354,
+    505360,
+    505361,
+    505362
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Physiotherapy",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    500450,
+    505450,
+    505451,
+    505452,
+    505460,
+    505461,
+    505462,
+    505463,
+    505464,
+    505465,
+    505466,
+    505467
+   ],
+   "groups": [],
+   "streams": [
+    "medical"
+   ]
+  },
+  {
+   "program": "Public-Relations",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    201102,
+    202111,
+    204102,
+    800100,
+    1501101
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Public-Relations",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302200,
+    807221
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Public-Relations",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    807323
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Public-Relations",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    807425,
+    807429
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Religious-Discourse-and-Community-Communication",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    103110,
+    104131,
+    104133,
+    201112,
+    201125,
+    800100,
+    800112
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Religious-Discourse-and-Community-Communication",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104224,
+    201203,
+    800214,
+    806241,
+    806251,
+    807222,
+    807223,
+    807224,
+    1501235
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Religious-Discourse-and-Community-Communication",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104319,
+    104323,
+    104343,
+    800312,
+    806351
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Religious-Discourse-and-Community-Communication",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    103453,
+    104415,
+    104419,
+    104444,
+    104445,
+    104446,
+    104451,
+    807428
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Sociology",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    104100,
+    201102,
+    202111,
+    204101
+   ],
+   "groups": [
+    "DEPT:Sociology"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Sociology",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    204241,
+    302200
+   ],
+   "groups": [
+    "UNIV_DOMAIN_G",
+    "UNIV_DOMAIN_H"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Sociology",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    204202,
+    204331,
+    204372,
+    204395
+   ],
+   "groups": [
+    "DEPT:Sociology",
+    "UNIV_DOMAIN_H",
+    "DEPT:Sociology",
+    "UNIV_DOMAIN_H"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Sociology",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    204416,
+    204464,
+    204493
+   ],
+   "groups": [
+    "DEPT:Sociology"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Special-Education",
+   "year": 1,
+   "term": 1,
+   "rule": "combination",
+   "courses": [
+    201102,
+    202111,
+    206115,
+    206146,
+    206161
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Special-Education",
+   "year": 2,
+   "term": 3,
+   "rule": "combination",
+   "courses": [
+    204102,
+    206260,
+    206263,
+    206340,
+    1501101
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Special-Education",
+   "year": 3,
+   "term": 5,
+   "rule": "combination",
+   "courses": [
+    206363,
+    206364,
+    206366,
+    302200
+   ],
+   "groups": [
+    "UNIV_DOMAIN_G",
+    "UNIV_DOMAIN_H",
+    "DEPT:Special-Education"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Special-Education",
+   "year": 4,
+   "term": 7,
+   "rule": "combination",
+   "courses": [
+    206460,
+    206461,
+    206462,
+    206463
+   ],
+   "groups": [
+    "UNIV_DOMAIN_H",
+    "DEPT:Special-Education"
+   ],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Strategic-Communication-and-Advertising",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    104100,
+    201102,
+    202112,
+    204102,
+    205111,
+    302160,
+    302170,
+    808100,
+    808102,
+    1501100,
+    1502133
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Strategic-Communication-and-Advertising",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302200,
+    302254,
+    807241,
+    807243,
+    808205,
+    808221,
+    808233,
+    1501242
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Strategic-Communication-and-Advertising",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    302363,
+    302370,
+    807341,
+    807343,
+    807345,
+    808300,
+    808305,
+    808307,
+    808324,
+    808325,
+    808331,
+    808345,
+    1601340
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Strategic-Communication-and-Advertising",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    807441,
+    807443,
+    807445,
+    807447,
+    807449
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Supply-Chain-Management",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301120,
+    302160,
+    302170,
+    308151,
+    1440100,
+    1503130
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Supply-Chain-Management",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301211,
+    302200,
+    302250,
+    302254,
+    302262,
+    308230,
+    308252,
+    308253,
+    1440264,
+    1503211,
+    1503228,
+    1503230,
+    1503231
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Supply-Chain-Management",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301310,
+    301321,
+    301322,
+    301324,
+    301325,
+    301327,
+    301343,
+    302340,
+    302341,
+    302344,
+    302345,
+    302346,
+    302350,
+    302360,
+    302361,
+    302362,
+    302363,
+    302365,
+    302366,
+    302367,
+    302369,
+    302370,
+    302371,
+    302372,
+    302373,
+    302374,
+    302376,
+    302377,
+    302381,
+    302382,
+    302383,
+    302387,
+    302388,
+    302389,
+    302391,
+    302392,
+    308331,
+    308332,
+    308334,
+    308351,
+    308352,
+    308355,
+    308361,
+    308362,
+    308365,
+    1503330,
+    1503332,
+    1503333,
+    1503334,
+    1503347
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Supply-Chain-Management",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    301414,
+    301420,
+    301421,
+    301425,
+    301426,
+    301428,
+    301429,
+    302443,
+    302449,
+    302452,
+    302453,
+    302460,
+    302461,
+    302462,
+    302463,
+    302464,
+    302465,
+    302467,
+    302468,
+    302470,
+    302471,
+    302472,
+    302474,
+    302476,
+    302485,
+    302488,
+    302493,
+    308430,
+    308431,
+    308450,
+    308452,
+    308453,
+    308455,
+    308461,
+    1503430,
+    1503431,
+    1503441,
+    1503446
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Sustainable-and-Renewable-Energy-Engineering",
+   "year": 1,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    406100,
+    406101,
+    1430118,
+    1501116
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Sustainable-and-Renewable-Energy-Engineering",
+   "year": 2,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    402202,
+    402216,
+    402217,
+    402241,
+    402255,
+    402256,
+    406200,
+    406201,
+    406202,
+    1440262
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Sustainable-and-Renewable-Energy-Engineering",
+   "year": 3,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    402340,
+    402348,
+    406300,
+    406301,
+    406302,
+    406320,
+    406321,
+    406330,
+    406331,
+    1502300
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  },
+  {
+   "program": "Sustainable-and-Renewable-Energy-Engineering",
+   "year": 4,
+   "term": null,
+   "rule": "pairwise",
+   "courses": [
+    406420,
+    406450,
+    406451,
+    406452,
+    406453,
+    406490,
+    406491,
+    406492
+   ],
+   "groups": [],
+   "streams": [
+    "men",
+    "women"
+   ]
+  }
+ ]
+}

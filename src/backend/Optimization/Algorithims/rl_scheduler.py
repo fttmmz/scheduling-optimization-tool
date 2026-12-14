@@ -1,7 +1,7 @@
 """Reinforcement-learning scheduler: a learned Q-function builds the timetable.
 
 Fitted Q iteration (batch Q-learning, Ernst, Geurts & Wehenkel 2005) with an
-XGBoost regressor. The design is in q_handover.md section 2; in short:
+XGBoost regressor. In short:
 
   Episode   one construction pass over GRASP's fixed difficulty order
             (order_sections_by_difficulty), hardest section first.

@@ -3,7 +3,7 @@
 Occupancy everywhere is keyed by slot ID: a room is busy at (room, slot id). Two DIFFERENT slots can still
 overlap in real time -- `M 09:30-10:45` and `MW 09:30-10:45`, or `R 08:00-11:59` and `R 08:00-12:00` -- and
 the slot-ID test treats them as free. Measured on the real snapshot, every algorithm produced 800 to 2,400
-such clashes per run while the evaluator reported 0 (PAPER_RESULTS_DRAFT.md section 00).
+such clashes per run while the evaluator reported 0.
 
 Two slots CLASH when they are the same slot, or share a day letter and at least one minute. Touching ends
 (09:15 and 09:15) do not clash. A slot whose times are unknown (not in models.SLOT_TIMES) clashes only with

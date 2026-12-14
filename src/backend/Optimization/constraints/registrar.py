@@ -25,7 +25,7 @@ registrar actually works, and this module carries that practice into the constra
                    (institution_data.SHARED_LAB_BUILDINGS).
 
 A practice counts only when the registrar uses it for at least 2 of a course's sections or at least half of
-them, so a one-off stays a one-off. Measured effect (PAPER_RESULTS_DRAFT.md section 00): with the real-time
+them, so a one-off stays a one-off. Measured effect: with the real-time
 clash rule, every algorithm reaches 0 or almost 0 hard conflicts and almost 0 unscheduled, against
 100-275 unscheduled on the 466-slot model.
 

@@ -9,6 +9,7 @@ from backend.Optimization.InstructorPreferences.preference_config import (
 from backend.Optimization.constraints import (
     registrar_guideline_ids,
     classify_section,
+    count_cohort_conflicts,
     cross_slot_pairs,
     same_class,
     get_required_room_type,
@@ -243,14 +244,16 @@ def count_hard_conflicts(schedule: list, rooms: list = None) -> int:
     """HARD tier: placements that cannot happen. A usable schedule has 0.
 
     Something in two places at once (room, instructor, a section's own blocks),
-    plus -- when *rooms* is given -- a class in a room the hard room rules
-    forbid. Pass *rooms* whenever you have them; without it the room rules are
-    not checked.
+    a student cohort whose term courses cannot be registered together (only
+    while cohorts are active, constraints/cohorts.py), plus -- when *rooms* is
+    given -- a class in a room the hard room rules forbid. Pass *rooms*
+    whenever you have them; without it the room rules are not checked.
     """
     total = (
             count_instructor_conflicts(schedule)
             + count_room_conflicts(schedule)
             + count_sibling_conflicts(schedule)
+            + count_cohort_conflicts(schedule)
     )
     if rooms is not None:
         total += count_room_rule_violations(schedule, rooms)

@@ -6,7 +6,8 @@ timeslot that passes the hard rules against the occupancy so far is scored,
 and the highest score wins. There is no sampling and no random choice among
 the top few; randomness only breaks exact ties in the score.
 
-The score is the one GRASP V3 uses (grasp_ml_experiments/v3_scoring_trace.py):
+The score is the one from the "GRASP V3" experiment (GRASP using the ranker as
+its room score; the experiment code is no longer in the repo):
 
     score = ROOM_SCORE_SCALE * room model score      (0..1 per section)
           + 50 if the hour fits the course-type guideline
@@ -25,7 +26,6 @@ SCORE_SOURCES chooses the table (env ML_GREEDY_SCORES, or score_source=):
     manual+hybrid   manual + 0.01 x hybrid, as GRASP V2 combines them
     formula         no model at all: GRASP's formula room score
 
-Measured (real snapshot, 2026-10-05, seeds 1-30): see q_handover.md section 5.
 Why it beats GRASP with the same score: GRASP scores only a random 15 rooms x
 15 timeslots per section and then picks at random among its top 3.
 """
